@@ -1,11 +1,11 @@
 # Flint
 
-![Tauri](https://shields.io)
-![React](https://shields.io)
-![TypeScript](https://shields.io)
-![Rust](https://shields.io)
-![WebRTC](https://shields.io)
-![Platform](https://shields.io)
+![Tauri-2.0-24C8DB?style=for-the-badge&logo=tauri&logoColor=white](https://shields.io)
+![React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://shields.io)
+![TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://shields.io)
+![Rust-1.85-000000?style=for-the-badge&logo=rust&logoColor=white](https://shields.io)
+![WebRTC-Enabled-333333?style=for-the-badge&logo=webrtc&logoColor=white](https://shields.io)
+![Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://shields.io)
 
 A local-first desktop workspace for notes, whiteboards, and real-time collaboration.
 
